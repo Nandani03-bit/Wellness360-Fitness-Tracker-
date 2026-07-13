@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.wellness360.controllers.DietController"
+      style="-fx-background-color: #f0f4f8;">
+    <padding><Insets top="30" bottom="30" left="40" right="40"/></padding>
+
+    <Label text="🥗 Diet Planner"
+           style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2e7d32;"/>
+    <Label fx:id="goalLabel" style="-fx-font-size: 14px; -fx-text-fill: #555;"/>
+
+    <Label text="Recommended Meals for Today:"
+           style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    <ListView fx:id="dietList" prefHeight="200"/>
+
+    <Label text="Log What You Ate:"
+           style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+    <HBox spacing="10">
+        <TextField fx:id="foodField" promptText="Food item" prefWidth="200" prefHeight="36"/>
+        <TextField fx:id="calorieField" promptText="Calories" prefWidth="100" prefHeight="36"/>
+        <Button text="Log" onAction="#logFood" prefHeight="36"
+                style="-fx-background-color: #2e7d32; -fx-text-fill: white; -fx-background-radius: 6;"/>
+    </HBox>
+
+    <Label fx:id="totalCaloriesLabel" style="-fx-font-size: 13px; -fx-text-fill: #2e7d32;"/>
+    <Label fx:id="messageLabel" style="-fx-text-fill: green;"/>
+
+    <Button text="← Back to Dashboard" onAction="#goBack"
+            style="-fx-background-color: transparent; -fx-text-fill: #2e7d32; -fx-underline: true; -fx-cursor: hand;"/>
+</VBox>

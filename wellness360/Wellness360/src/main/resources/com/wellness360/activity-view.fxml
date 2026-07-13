@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.wellness360.controllers.ActivityController"
+      style="-fx-background-color: #f0f4f8;">
+    <padding><Insets top="30" bottom="30" left="40" right="40"/></padding>
+
+    <Label text="🏃 Activity Tracker"
+           style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2e7d32;"/>
+
+    <Label text="Steps today:" style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+    <TextField fx:id="stepsField" promptText="Enter steps" prefWidth="300" prefHeight="36"/>
+
+    <Label text="Workout duration (minutes):" style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+    <TextField fx:id="workoutField" promptText="Enter minutes" prefWidth="300" prefHeight="36"/>
+
+    <Label text="Heart rate (bpm):" style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+    <TextField fx:id="heartRateField" promptText="Enter heart rate" prefWidth="300" prefHeight="36"/>
+
+    <Label text="Current weight (kg):" style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+    <TextField fx:id="weightField" promptText="Enter weight" prefWidth="300" prefHeight="36"/>
+
+    <Label fx:id="bmiLabel" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2e7d32;"/>
+    <Label fx:id="messageLabel"/>
+
+    <Button text="Save Activity" onAction="#saveActivity" prefHeight="40" prefWidth="300"
+            style="-fx-background-color: #2e7d32; -fx-text-fill: white; -fx-background-radius: 6;"/>
+
+    <Button text="← Back to Dashboard" onAction="#goBack"
+            style="-fx-background-color: transparent; -fx-text-fill: #2e7d32; -fx-underline: true; -fx-cursor: hand;"/>
+</VBox>

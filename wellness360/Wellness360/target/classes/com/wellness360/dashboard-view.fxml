@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.wellness360.controllers.DashboardController"
+      style="-fx-background-color: #f0f4f8;">
+    <padding>
+        <Insets top="40" bottom="40" left="60" right="60"/>
+    </padding>
+
+    <Label fx:id="welcomeLabel"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2e7d32;"/>
+    <Label text="What would you like to track today?"
+           style="-fx-font-size: 14px; -fx-text-fill: #888;"/>
+
+    <GridPane hgap="20" vgap="20" alignment="CENTER">
+        <Button text="🥗 Diet Planner" onAction="#openDiet"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Button text="🧘 Yoga Module" onAction="#openYoga"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Button text="🌿 Remedies" onAction="#openRemedy"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Button text="🏃 Activity Tracker" onAction="#openActivity"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Button text="😴 Sleep Tracker" onAction="#openSleep"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Button text="📊 Reports" onAction="#openReports"
+                prefWidth="180" prefHeight="80"
+                style="-fx-background-color: #ffffff; -fx-border-color: #2e7d32; -fx-border-radius: 10; -fx-background-radius: 10; -fx-font-size: 14px; -fx-cursor: hand;"
+                GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    </GridPane>
+
+    <Button text="Logout" onAction="#handleLogout"
+            prefWidth="150" prefHeight="36"
+            style="-fx-background-color: #c0392b; -fx-text-fill: white; -fx-background-radius: 6; -fx-cursor: hand;"/>
+</VBox>
